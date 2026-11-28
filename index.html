@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Vedang &amp; Darshani — Wedding Invitation</title>
+  <meta name="description" content="Wedding Invitation of Vedang &amp; Darshani — 16th February 2027, Royal Kesari, Banswara." />
+
+  <!-- Google Fonts: Cinzel Decorative, Cormorant Garamond, Noto Serif Devanagari -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Noto+Serif+Devanagari:wght@400;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Falling Rose & Lotus Petals Layer -->
+  <div class="petal-layer" id="petalLayer" aria-hidden="true"></div>
+
+  <main class="invite-shell" id="inviteShell">
+
+    <!-- =========================================================
+         SECTION 1: SHRI GANESH CARD (WATERCOLOUR HERITAGE)
+         ========================================================= -->
+    <section class="card-section card-ganesh" id="section-ganesh" aria-label="Shri Ganesh Invocation">
+      <div class="card-frame ganesh-frame">
+        <div class="card-content ganesh-content">
+          <div class="ganesh-top reveal-up" data-delay="80">
+            <p class="devanagari-invocation">ॐ श्री गणेशाय नमः</p>
+            <span class="ganesh-sub-kicker">Shubh Vivah Nimantran</span>
+          </div>
+
+          <!-- Open space for the painted Lord Ganesha on Pink Lotus -->
+          <div class="ganesh-artwork-spacer" aria-hidden="true"></div>
+
+          <!-- Shloka Panel -->
+          <div class="shloka-panel" id="shlokaBlock">
+            <p class="shloka-sanskrit" data-word-fade>
+              वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ ।<br />
+              निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥
+            </p>
+            <p class="shloka-translation" data-word-fade data-delay-offset="900">
+              May Lord Ganesha bless this auspicious union and remove all obstacles.
+            </p>
+          </div>
+
+          <a href="#section-scroll" class="scroll-cue-pill reveal-up" data-delay="650">
+            <span>Scroll to Unveil</span>
+            <span class="scroll-arrow">↓</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 2: ROLLED PAPER SCROLL (VD MONOGRAM + PETALS + CALENDAR)
+         ========================================================= -->
+    <section class="card-section card-scroll" id="section-scroll" aria-label="Wedding Invitation Scroll">
+      <div class="card-frame">
+        <div class="corner-ornament corner-tl" aria-hidden="true"></div>
+        <div class="corner-ornament corner-tr" aria-hidden="true"></div>
+        <div class="corner-ornament corner-bl" aria-hidden="true"></div>
+        <div class="corner-ornament corner-br" aria-hidden="true"></div>
+
+        <div class="card-content scroll-stage">
+          <p class="section-eyebrow reveal-up">Auspicious Invitation</p>
+
+          <!-- Interactive Rolled Scroll -->
+          <div class="parchment-scroll" id="parchmentScroll" role="button" tabindex="0" aria-expanded="false" aria-label="Tap to unroll wedding invitation scroll">
+            <div class="scroll-rod scroll-rod-top">
+              <span class="rod-cap rod-cap-left"></span>
+              <span class="rod-body"></span>
+              <span class="rod-cap rod-cap-right"></span>
+            </div>
+
+            <!-- Closed Monogram State -->
+            <div class="scroll-closed-face">
+              <div class="wax-seal">
+                <span class="monogram-text">VD</span>
+              </div>
+              <p class="tap-hint">Tap to unroll the scroll</p>
+            </div>
+
+            <!-- Unrolled Paper Content -->
+            <div class="scroll-paper" id="scrollPaper">
+              <div class="scroll-inner">
+                <p class="scroll-kicker">Shubh Vivah</p>
+                <h1 class="scroll-title">Wedding Invitation</h1>
+                <div class="gold-divider compact"><span>❖</span></div>
+
+                <div class="couple-names">
+                  <span class="name-groom">Vedang</span>
+                  <span class="name-amp">&amp;</span>
+                  <span class="name-bride">Darshani</span>
+                </div>
+
+                <p class="scroll-subtext">Request the honour of your gracious presence to celebrate their wedding</p>
+
+                <div class="scroll-meta">
+                  <div class="meta-row">
+                    <span class="meta-label">Date</span>
+                    <!-- Date Button -> Add to Google Calendar -->
+                    <a
+                      href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wedding+of+Vedang+%26+Darshani&dates=20270216/20270217&details=Shubh+Vivah+of+Vedang+%26+Darshani+at+Royal+Kesari%2C+Banswara.&location=Royal+Kesari%2C+Banswara%2C+Rajasthan"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="date-calendar-btn"
+                      id="calendarBtn"
+                      aria-label="Add Wedding of Vedang and Darshani on 16th February 2027 to Google Calendar"
+                    >
+                      <span class="cal-date-text">16th February 2027, Tuesday</span>
+                      <span class="cal-sub-label">📅 Add to Google Calendar</span>
+                    </a>
+                  </div>
+                  <div class="meta-row">
+                    <span class="meta-label">Venue</span>
+                    <span class="meta-value">Royal Kesari, Banswara</span>
+                  </div>
+                </div>
+
+                <button type="button" class="scroll-reclose" id="scrollReclose" aria-label="Roll scroll back up">
+                  Roll up ↑
+                </button>
+              </div>
+            </div>
+
+            <div class="scroll-rod scroll-rod-bottom">
+              <span class="rod-cap rod-cap-left"></span>
+              <span class="rod-body"></span>
+              <span class="rod-cap rod-cap-right"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3: THE CELEBRATIONS (DRESS CODE UNDER EACH CARD)
+         ========================================================= -->
+    <section class="card-section card-events" id="section-events" aria-label="The Celebrations">
+      <div class="card-frame">
+        <div class="corner-ornament corner-tl" aria-hidden="true"></div>
+        <div class="corner-ornament corner-tr" aria-hidden="true"></div>
+        <div class="corner-ornament corner-bl" aria-hidden="true"></div>
+        <div class="corner-ornament corner-br" aria-hidden="true"></div>
+
+        <div class="card-content events-content">
+          <div class="section-header reveal-up">
+            <p class="section-eyebrow">Save the Dates</p>
+            <h2 class="section-title">The Celebrations</h2>
+            <p class="section-subtitle">Swipe across events &amp; tap any card for details</p>
+          </div>
+
+          <div class="events-carousel" id="eventsCarousel" role="list">
+            <!-- 1. Chota Ganesh -->
+            <div class="event-slide" role="listitem">
+              <article class="event-card" tabindex="0" data-event-index="0">
+                <span class="event-date-badge">11 Feb 2027</span>
+                <h3 class="event-name">Chota Ganesh</h3>
+                <p class="event-time">7:00 AM</p>
+                <p class="event-venue">D-3, Gokul Dham Society, Banswara</p>
+                <span class="tap-detail-hint">Tap to expand ↗</span>
+              </article>
+              <div class="colour-pill" aria-label="Colour theme: Saffron and Cream">
+                <span class="colour-pill-label">Colour theme: Saffron &amp; Cream</span>
+                <span class="colour-dots">
+                  <i class="dot" style="background:#e07a2b"></i>
+                  <i class="dot" style="background:#fbf5e6; border:1px solid #c69f4b"></i>
+                  <i class="dot" style="background:#b22222"></i>
+                </span>
+              </div>
+            </div>
+
+            <!-- 2. Mehndi -->
+            <div class="event-slide" role="listitem">
+              <article class="event-card" tabindex="0" data-event-index="1">
+                <span class="event-date-badge">13 Feb 2027</span>
+                <h3 class="event-name">Mehndi</h3>
+                <p class="event-time">Full Day</p>
+                <p class="event-venue">D-3, Gokul Dham Society, Banswara</p>
+                <span class="tap-detail-hint">Tap to expand ↗</span>
+              </article>
+              <div class="colour-pill" aria-label="Colour theme: Shades of Green">
+                <span class="colour-pill-label">Colour theme: Shades of green</span>
+                <span class="colour-dots">
+                  <i class="dot" style="background:#1f4d2e"></i>
+                  <i class="dot" style="background:#4d8055"></i>
+                  <i class="dot" style="background:#9ec18d"></i>
+                </span>
+              </div>
+            </div>
+
+            <!-- 3. Haldi -->
+            <div class="event-slide" role="listitem">
+              <article class="event-card" tabindex="0" data-event-index="2">
+                <span class="event-date-badge">14 Feb 2027</span>
+                <h3 class="event-name">Haldi</h3>
+                <p class="event-time">10:00 AM</p>
+                <p class="event-venue">Bhavardeep Vatika, Banswara</p>
+                <span class="tap-detail-hint">Tap to expand ↗</span>
+              </article>
+              <div class="colour-pill" aria-label="Colour theme: Yellow and White">
+                <span class="colour-pill-label">Colour theme: Yellow &amp; white</span>
+                <span class="colour-dots">
+                  <i class="dot" style="background:#f2c12e"></i>
+                  <i class="dot" style="background:#ffe37a"></i>
+                  <i class="dot" style="background:#ffffff; border:1px solid #c69f4b"></i>
+                </span>
+              </div>
+            </div>
+
+            <!-- 4. Sangeet -->
+            <div class="event-slide" role="listitem">
+              <article class="event-card" tabindex="0" data-event-index="3">
+                <span class="event-date-badge">14 Feb 2027</span>
+                <h3 class="event-name">Sangeet</h3>
+                <p class="event-time">7:00 PM</p>
+                <p class="event-venue">Bhavardeep Vatika, Banswara</p>
+                <span class="tap-detail-hint">Tap to expand ↗</span>
+              </article>
+              <div class="colour-pill" aria-label="Colour theme: Jewel Tones">
+                <span class="colour-pill-label">Colour theme: Jewel tones</span>
+                <span class="colour-dots">
+                  <i class="dot" style="background:#0f5257"></i>
+                  <i class="dot" style="background:#6b1d45"></i>
+                  <i class="dot" style="background:#1b3668"></i>
+                </span>
+              </div>
+            </div>
+
+            <!-- 5. Tilak Sanskar -->
+            <div class="event-slide" role="listitem">
+              <article class="event-card" tabindex="0" data-event-index="4">
+                <span class="event-date-badge">15 Feb 2027</span>
+                <h3 class="event-name">Tilak Sanskar</h3>
+                <p class="event-time">4:00 PM</p>
+                <p class="event-venue">Royal Kesari, Banswara</p>
+                <span class="tap-detail-hint">Tap to expand ↗</span>
+              </article>
+              <div class="colour-pill" aria-label="Colour theme: Saffron and Gold">
+                <span class="colour-pill-label">Colour theme: Saffron &amp; gold</span>
+                <span class="colour-dots">
+                  <i class="dot" style="background:#d96b27"></i>
+                  <i class="dot" style="background:#d2b48c"></i>
+                  <i class="dot" style="background:#c69f4b"></i>
+                </span>
+              </div>
+            </div>
+
+            <!-- 6. Reception -->
+            <div class="event-slide" role="listitem">
+              <article class="event-card" tabindex="0" data-event-index="5">
+                <span class="event-date-badge">15 Feb 2027</span>
+                <h3 class="event-name">Reception</h3>
+                <p class="event-time">Evening Celebrations</p>
+                <p class="event-venue">Royal Kesari, Banswara</p>
+                <span class="tap-detail-hint">Tap to expand ↗</span>
+              </article>
+              <div class="colour-pill" aria-label="Colour theme: Ivory and Olive Gold">
+                <span class="colour-pill-label">Colour theme: Ivory &amp; olive</span>
+                <span class="colour-dots">
+                  <i class="dot" style="background:#f5efe0; border:1px solid #c69f4b"></i>
+                  <i class="dot" style="background:#556b2f"></i>
+                  <i class="dot" style="background:#b8860b"></i>
+                </span>
+              </div>
+            </div>
+
+            <!-- 7. Shadi / Shubh Vivah -->
+            <div class="event-slide" role="listitem">
+              <article class="event-card event-card-featured" tabindex="0" data-event-index="6">
+                <span class="event-date-badge">16 Feb 2027</span>
+                <h3 class="event-name">Shubh Vivah</h3>
+                <p class="event-time">Shadi Ceremony</p>
+                <p class="event-venue">Royal Kesari, Banswara</p>
+                <span class="tap-detail-hint">Tap to expand ↗</span>
+              </article>
+              <div class="colour-pill" aria-label="Colour theme: Royal Pastels">
+                <span class="colour-pill-label">Colour theme: Royal pastels</span>
+                <span class="colour-dots">
+                  <i class="dot" style="background:#e8c5c8"></i>
+                  <i class="dot" style="background:#c7d6c1"></i>
+                  <i class="dot" style="background:#e6d5b8"></i>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-dots" id="eventsDots" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 4: PRE-WEDDING SHOOT (HORIZONTAL SWIPE)
+         ========================================================= -->
+    <section class="card-section card-gallery" id="section-gallery" aria-label="Pre-Wedding Shoot">
+      <div class="card-frame">
+        <div class="corner-ornament corner-tl" aria-hidden="true"></div>
+        <div class="corner-ornament corner-tr" aria-hidden="true"></div>
+        <div class="corner-ornament corner-bl" aria-hidden="true"></div>
+        <div class="corner-ornament corner-br" aria-hidden="true"></div>
+
+        <div class="card-content gallery-content">
+          <div class="section-header reveal-up">
+            <p class="section-eyebrow">Captured Moments</p>
+            <h2 class="section-title">Pre-Wedding Shoot</h2>
+            <p class="section-subtitle">Swipe through our memories · Tap to view</p>
+          </div>
+
+          <div class="photo-carousel" id="photoCarousel">
+            <figure class="photo-slide" data-photo-index="0" tabindex="0">
+              <div class="photo-mat">
+                <img src="images/photo-1.jpg" alt="Vedang and Darshani in ivory traditional attire" loading="lazy" />
+              </div>
+              <figcaption>Forever begins here</figcaption>
+            </figure>
+
+            <figure class="photo-slide" data-photo-index="1" tabindex="0">
+              <div class="photo-mat">
+                <img src="images/photo-2.jpg" alt="Vedang and Darshani smiling together" loading="lazy" />
+              </div>
+              <figcaption>Candid laughter</figcaption>
+            </figure>
+
+            <figure class="photo-slide" data-photo-index="2" tabindex="0">
+              <div class="photo-mat">
+                <img src="images/photo-3.jpg" alt="Close-up portrait of Vedang and Darshani" loading="lazy" />
+              </div>
+              <figcaption>Two hearts, one story</figcaption>
+            </figure>
+
+            <figure class="photo-slide" data-photo-index="3" tabindex="0">
+              <div class="photo-mat">
+                <img src="images/photo-4.jpg" alt="Vedang and Darshani in matching coral outfits" loading="lazy" />
+              </div>
+              <figcaption>Sunlit afternoons</figcaption>
+            </figure>
+
+            <figure class="photo-slide" data-photo-index="4" tabindex="0">
+              <div class="photo-mat">
+                <img src="images/photo-5.jpg" alt="Vedang and Darshani festive portrait" loading="lazy" />
+              </div>
+              <figcaption>With love &amp; blessings</figcaption>
+            </figure>
+          </div>
+
+          <div class="carousel-dots" id="photoDots" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 5: SEND YOUR WISHES ON WHATSAPP
+         ========================================================= -->
+    <section class="card-section card-wishes" id="section-wishes" aria-label="Send Your Wishes on WhatsApp">
+      <div class="card-frame">
+        <div class="corner-ornament corner-tl" aria-hidden="true"></div>
+        <div class="corner-ornament corner-tr" aria-hidden="true"></div>
+        <div class="corner-ornament corner-bl" aria-hidden="true"></div>
+        <div class="corner-ornament corner-br" aria-hidden="true"></div>
+
+        <div class="card-content wishes-content">
+          <div class="section-header reveal-up">
+            <p class="section-eyebrow">Blessings &amp; Love</p>
+            <h2 class="section-title">Send Your Wishes</h2>
+            <p class="section-subtitle">Drop a heartfelt note for Vedang &amp; Darshani</p>
+          </div>
+
+          <form class="wishes-form reveal-up" id="wishesForm" data-delay="120">
+            <label class="form-field">
+              <span>Your Name</span>
+              <input type="text" id="wishName" name="wishName" required placeholder="e.g., Riya &amp; Kabir" />
+            </label>
+
+            <label class="form-field">
+              <span>Your Message</span>
+              <textarea id="wishMessage" name="wishMessage" rows="4" required placeholder="Wishing you both a lifetime of love and laughter..."></textarea>
+            </label>
+
+            <button type="submit" class="btn-whatsapp">
+              <span>Send on WhatsApp ↗</span>
+            </button>
+          </form>
+
+          <p class="wishes-note reveal-up">Opens WhatsApp with your message ready to send</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 6: SHARE YOUR PHOTOS (ALBUM UPLOAD)
+         ========================================================= -->
+    <section class="card-section card-share-photos" id="section-share-photos" aria-label="Share Your Photos">
+      <div class="card-frame">
+        <div class="corner-ornament corner-tl" aria-hidden="true"></div>
+        <div class="corner-ornament corner-tr" aria-hidden="true"></div>
+        <div class="corner-ornament corner-bl" aria-hidden="true"></div>
+        <div class="corner-ornament corner-br" aria-hidden="true"></div>
+
+        <div class="card-content share-photos-content">
+          <div class="section-header reveal-up">
+            <p class="section-eyebrow">Guest Album</p>
+            <h2 class="section-title">Share Your Photos</h2>
+            <p class="section-subtitle">Tap below to pick wedding moments from your phone</p>
+          </div>
+
+          <div class="upload-box reveal-up" data-delay="120">
+            <input
+              type="file"
+              id="guestPhotoInput"
+              accept="image/*"
+              multiple
+              hidden
+            />
+            <label for="guestPhotoInput" class="upload-trigger">
+              <span class="upload-icon">📷</span>
+              <span class="upload-label">Tap to Pick Photos</span>
+              <span class="upload-sub">Select one or more photos</span>
+            </label>
+
+            <div class="upload-progress-wrap" id="uploadProgressWrap" hidden>
+              <div class="upload-progress-meta">
+                <span id="uploadStatusText">Uploading...</span>
+                <span id="uploadPercentText">0%</span>
+              </div>
+              <div class="upload-progress-track">
+                <div class="upload-progress-bar" id="uploadProgressBar"></div>
+              </div>
+            </div>
+
+            <div class="upload-grid" id="uploadGrid" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 7: RSVP CARD
+         ========================================================= -->
+    <section class="card-section card-rsvp" id="section-rsvp" aria-label="RSVP">
+      <div class="card-frame">
+        <div class="corner-ornament corner-tl" aria-hidden="true"></div>
+        <div class="corner-ornament corner-tr" aria-hidden="true"></div>
+        <div class="corner-ornament corner-bl" aria-hidden="true"></div>
+        <div class="corner-ornament corner-br" aria-hidden="true"></div>
+
+        <div class="card-content rsvp-content">
+          <div class="section-header reveal-up">
+            <p class="section-eyebrow">Kindly Reply</p>
+            <h2 class="section-title">RSVP</h2>
+            <p class="section-subtitle">Your presence is the greatest gift</p>
+          </div>
+
+          <form class="rsvp-form reveal-up" id="rsvpForm" data-delay="150">
+            <label class="form-field">
+              <span>Your Name</span>
+              <input type="text" name="guestName" required placeholder="e.g., Aarav Sharma" />
+            </label>
+
+            <div class="form-row">
+              <label class="form-field">
+                <span>Guests</span>
+                <select name="guestCount">
+                  <option value="1">1 Guest</option>
+                  <option value="2" selected>2 Guests</option>
+                  <option value="3">3 Guests</option>
+                  <option value="4">4 Guests</option>
+                  <option value="5+">5+ Guests</option>
+                </select>
+              </label>
+
+              <label class="form-field">
+                <span>Attending</span>
+                <select name="attending">
+                  <option value="Joyfully Accepts">Joyfully Accepts</option>
+                  <option value="Regretfully Declines">With Best Wishes</option>
+                </select>
+              </label>
+            </div>
+
+            <label class="form-field">
+              <span>Blessings or Note for Vedang &amp; Darshani</span>
+              <textarea name="note" rows="2" placeholder="Write a warm wish..."></textarea>
+            </label>
+
+            <button type="submit" class="btn-gold">Confirm Presence</button>
+          </form>
+
+          <div class="rsvp-success" id="rsvpSuccess" hidden>
+            <div class="wax-seal mini"><span>VD</span></div>
+            <h3>Dhanyawad!</h3>
+            <p id="rsvpSuccessMsg">We look forward to celebrating with you in Banswara.</p>
+            <button type="button" class="btn-outline" id="rsvpReset">Edit Response</button>
+          </div>
+
+          <p class="rsvp-signoff reveal-up">With love, <strong>Vedang &amp; Darshani</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 8: VENUE CARD (GOOGLE MAPS)
+         ========================================================= -->
+    <section class="card-section card-venue" id="section-venue" aria-label="Venues and Directions">
+      <div class="card-frame">
+        <div class="corner-ornament corner-tl" aria-hidden="true"></div>
+        <div class="corner-ornament corner-tr" aria-hidden="true"></div>
+        <div class="corner-ornament corner-bl" aria-hidden="true"></div>
+        <div class="corner-ornament corner-br" aria-hidden="true"></div>
+
+        <div class="card-content venue-content">
+          <div class="section-header reveal-up">
+            <p class="section-eyebrow">Directions</p>
+            <h2 class="section-title">The Venues</h2>
+            <p class="section-subtitle">Banswara, Rajasthan</p>
+          </div>
+
+          <div class="venue-list">
+            <div class="venue-item venue-primary reveal-up" data-delay="100">
+              <div class="venue-info">
+                <span class="venue-tag">Tilak · Reception · Shadi</span>
+                <h3>Royal Kesari</h3>
+                <p>Banswara, Rajasthan</p>
+              </div>
+              <a
+                href="https://share.google/wVI9zUj1gC9MTOlRC"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-maps"
+              >
+                Open in Google Maps ↗
+              </a>
+            </div>
+
+            <div class="venue-item reveal-up" data-delay="200">
+              <div class="venue-info">
+                <span class="venue-tag">Haldi · Sangeet</span>
+                <h3>Bhavardeep Vatika</h3>
+                <p>Banswara, Rajasthan</p>
+              </div>
+              <a
+                href="https://share.google/JrddhgouofvQJDeZh"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-maps"
+              >
+                Open in Google Maps ↗
+              </a>
+            </div>
+
+            <div class="venue-item reveal-up" data-delay="300">
+              <div class="venue-info">
+                <span class="venue-tag">Chota Ganesh · Mehndi</span>
+                <h3>D-3, Gokul Dham Society</h3>
+                <p>Banswara, Rajasthan</p>
+              </div>
+              <a
+                href="https://share.google/Mk00OE75WNtYQfA41"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-maps"
+              >
+                Open in Google Maps ↗
+              </a>
+            </div>
+          </div>
+
+          <footer class="card-footer">
+            <div class="gold-divider compact"><span>✦</span></div>
+            <p>Vedang &amp; Darshani · 16.02.2027</p>
+          </footer>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       FULL-SCREEN EVENT MODAL
+       ========================================================= -->
+  <div class="modal-backdrop" id="eventModal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalEventName">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close event details">✕</button>
+      <div class="corner-ornament corner-tl" aria-hidden="true"></div>
+      <div class="corner-ornament corner-tr" aria-hidden="true"></div>
+      <div class="corner-ornament corner-bl" aria-hidden="true"></div>
+      <div class="corner-ornament corner-br" aria-hidden="true"></div>
+
+      <p class="section-eyebrow" id="modalEventDate"></p>
+      <h2 class="modal-title" id="modalEventName"></h2>
+      <div class="gold-divider compact"><span>❖</span></div>
+
+      <div class="modal-details">
+        <div class="modal-detail-row">
+          <span class="meta-label">Time</span>
+          <span class="meta-value" id="modalEventTime"></span>
+        </div>
+        <div class="modal-detail-row">
+          <span class="meta-label">Venue</span>
+          <span class="meta-value" id="modalEventVenue"></span>
+        </div>
+        <div class="modal-detail-row">
+          <span class="meta-label">Colour Theme</span>
+          <div class="modal-palette" id="modalPalette"></div>
+        </div>
+      </div>
+
+      <p class="modal-note" id="modalEventNote"></p>
+
+      <a href="#" target="_blank" rel="noopener noreferrer" class="btn-gold modal-map-btn" id="modalMapLink">
+        Open in Google Maps ↗
+      </a>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       FULL-SCREEN PHOTO LIGHTBOX
+       ========================================================= -->
+  <div class="modal-backdrop lightbox-backdrop" id="photoModal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="Photo Preview">
+    <div class="lightbox-inner">
+      <button type="button" class="modal-close lightbox-close" id="photoModalClose" aria-label="Close photo">✕</button>
+      <img src="" alt="" id="lightboxImg" />
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
